@@ -21,9 +21,3 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
 
-## 📊 Estadísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Karina12d&show_icons=true&hide_border=true&bg_color=1e1b4b&title_color=c4b5fd&icon_color=34d399&text_color=e9d5ff"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karina12d&layout=compact&hide_border=true&bg_color=1e1b4b&title_color=c4b5fd&text_color=e9d5ff"/>
-</p>
