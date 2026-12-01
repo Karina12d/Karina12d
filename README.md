@@ -6,7 +6,6 @@
 
 - 🎓 Estudiante de **Sistemas de la Información** en la **Universidad Central del Ecuador (UCE)**
 - 🌐 Aprendiendo **desarrollo web** y diseño de interfaces
-- 🤝 Trabajo en equipo con metodologías ágiles (**Scrum**)
 
 ## 🛠️ Tecnologías y herramientas
 
@@ -21,15 +20,6 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
-
-## 🚀 Proyectos destacados
-
-| Proyecto | Descripción |
-|---|---|
-| 🛒 **UCE Trade** | Marketplace de emprendimientos de la comunidad UCE (Programación Web, equipo Scrum) |
-| 🎬 **[PitchFive](https://github.com/Karina12d/PitchFive)** | Plataforma de video-pitch, diseño en Figma |
-| 🐍 **[Scrape-y-BigFive](https://github.com/Karina12d/Scrape-y-BigFive)** | Web scraping con Python |
-| ⚡ **[Project-Vanilla-and-Api-Pokemon](https://github.com/Karina12d/Project-Vanilla-and-Api-Pokemon)** | Proyecto con consumo de API |
 
 ## 📊 Estadísticas
 
