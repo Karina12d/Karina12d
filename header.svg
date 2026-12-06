@@ -26,9 +26,7 @@
     <stop offset="0" stop-color="#1e1b4b"/>
     <stop offset="1" stop-color="#3b0764"/>
   </linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-    <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
-  </pattern>
+
   <clipPath id="typeclip"><rect class="typing" x="330" y="196" height="30" width="520"/></clipPath>
 </defs>
 <rect width="900" height="300" rx="18" fill="url(#bg)"/>
