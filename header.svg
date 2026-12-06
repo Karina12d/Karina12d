@@ -16,8 +16,6 @@
   .float2 { animation: fl 6s ease-in-out infinite 1s; }
   .float3 { animation: fl 5.5s ease-in-out infinite 2s; }
   @keyframes fl { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-  .tail { animation: wag 1.6s ease-in-out infinite; transform-origin: 224px 234px; }
-  @keyframes wag { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-12deg); } }
   .typing { animation: type 3.5s steps(46) 0.5s both; }
   @keyframes type { from { width: 0; } to { width: 520px; } }
 </style>
@@ -26,7 +24,9 @@
     <stop offset="0" stop-color="#1e1b4b"/>
     <stop offset="1" stop-color="#3b0764"/>
   </linearGradient>
-
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+  </pattern>
   <clipPath id="typeclip"><rect class="typing" x="330" y="196" height="30" width="520"/></clipPath>
 </defs>
 <rect width="900" height="300" rx="18" fill="url(#bg)"/>
@@ -112,7 +112,6 @@
   <circle cx="300" cy="140" r="1.8" fill="#c4b5fd"/><circle cx="120" cy="22" r="1.6" fill="#f5f3ff"/>
 </g>
 <g class="bob" shape-rendering="crispEdges">
-<path d="M224 234 q 34 6 40 -30 q 4 -24 24 -26" stroke="#ecc9a6" stroke-width="7" fill="none" stroke-linecap="round" class="tail" shape-rendering="auto"/>
 <path d="M72 50h32v8h-32zM184 50h32v8h-32zM64 58h8v8h-8zM104 58h8v8h-8zM176 58h8v8h-8zM216 58h8v8h-8zM64 66h8v8h-8zM112 66h64v8h-64zM216 66h8v8h-8zM56 74h8v8h-8zM224 74h8v8h-8zM64 82h8v8h-8zM216 82h8v8h-8zM64 90h8v8h-8zM216 90h8v8h-8zM48 98h8v8h-8zM72 98h8v8h-8zM208 98h8v8h-8zM232 98h8v8h-8zM48 106h8v8h-8zM72 106h8v8h-8zM208 106h8v8h-8zM232 106h8v8h-8zM48 114h8v8h-8zM72 114h8v8h-8zM208 114h8v8h-8zM232 114h8v8h-8zM48 122h8v8h-8zM232 122h8v8h-8zM48 130h8v8h-8zM232 130h8v8h-8zM48 138h8v8h-8zM72 138h8v8h-8zM208 138h8v8h-8zM232 138h8v8h-8zM48 146h8v8h-8zM72 146h8v8h-8zM120 146h48v8h-48zM208 146h8v8h-8zM232 146h8v8h-8zM48 154h32v8h-32zM112 154h8v8h-8zM168 154h8v8h-8zM208 154h32v8h-32zM80 162h8v8h-8zM120 162h8v8h-8zM160 162h8v8h-8zM200 162h8v8h-8zM88 170h8v8h-8zM192 170h8v8h-8zM96 178h8v8h-8zM184 178h8v8h-8zM104 186h8v8h-8zM176 186h8v8h-8zM96 194h8v8h-8zM184 194h8v8h-8zM88 202h8v8h-8zM192 202h8v8h-8zM56 242h8v8h-8zM80 242h8v8h-8zM200 242h8v8h-8zM224 242h8v8h-8zM56 258h176v8h-176z" fill="#4a2c22"/>
 <path d="M72 58h32v8h-32zM184 58h32v8h-32zM104 66h8v8h-8zM176 66h8v8h-8zM64 74h8v8h-8zM104 74h8v8h-8zM176 74h8v8h-8zM216 74h8v8h-8zM112 82h64v8h-64zM72 90h16v8h-16zM104 90h80v8h-80zM200 90h16v8h-16zM96 98h96v8h-96zM80 106h128v8h-128zM80 114h24v8h-24zM120 114h48v8h-48zM184 114h24v8h-24zM72 122h32v8h-32zM120 122h48v8h-48zM184 122h32v8h-32zM72 130h32v8h-32zM120 130h48v8h-48zM184 130h32v8h-32zM96 138h40v8h-40zM152 138h40v8h-40zM80 146h40v8h-40zM168 146h40v8h-40zM80 154h32v8h-32zM176 154h32v8h-32zM88 162h32v8h-32zM168 162h32v8h-32zM96 170h32v8h-32zM160 170h32v8h-32zM104 178h16v8h-16zM128 178h32v8h-32zM168 178h16v8h-16zM112 186h8v8h-8zM128 186h32v8h-32zM168 186h8v8h-8zM104 194h24v8h-24zM160 194h24v8h-24zM96 202h96v8h-96zM64 242h16v8h-16zM208 242h16v8h-16z" fill="#ecc9a6"/>
 <path d="M72 66h32v8h-32zM184 66h32v8h-32zM72 74h32v8h-32zM184 74h32v8h-32zM72 82h32v8h-32zM184 82h32v8h-32z" fill="#f7a8c4"/>
